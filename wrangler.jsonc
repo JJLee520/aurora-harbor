@@ -12,7 +12,7 @@
   },
   "routes": [
     {
-      "pattern": "pp.aaabbcc123.ccwu.cc",
+      "pattern": "kl.aaabbcc123.ccwu.cc",
       "custom_domain": true
     }
   ]
